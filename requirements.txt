@@ -1,0 +1,7 @@
+timm
+ultralytics
+gradio
+scikit-learn
+matplotlib
+pandas
+jupyter

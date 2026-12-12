@@ -1,0 +1,10 @@
+.venv/
+data/
+models/
+runs/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.onnx
+*.zip
